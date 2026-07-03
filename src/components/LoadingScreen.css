@@ -1,0 +1,50 @@
+.loading-screen-shell {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  background: radial-gradient(circle at top, rgba(255, 45, 120, 0.16), transparent 45%), #0d1117;
+}
+
+.loading-screen-shell__card {
+  width: min(100%, 420px);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.75rem;
+  border: 1px solid #2a3348;
+  border-radius: 1rem;
+  background-color: rgba(22, 27, 34, 0.95);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+}
+
+.loading-screen-shell__spinner {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 3px solid rgba(255, 45, 120, 0.25);
+  border-top-color: #ff2d78;
+  animation: spin 0.9s linear infinite;
+}
+
+.loading-screen-shell__title {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #e6edf3;
+}
+
+.loading-screen-shell__message {
+  margin: 0;
+  color: #7d8590;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

@@ -1,0 +1,43 @@
+.app-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.app-logo__icon {
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #ff2d78 0%, #ff6b9d 100%);
+  color: #fff;
+  box-shadow: 0 10px 30px rgba(255, 45, 120, 0.18);
+}
+
+.app-logo__icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.app-logo__name {
+  color: #e6edf3;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.app-logo__name span {
+  color: #ff2d78;
+}
+
+@media (max-width: 720px) {
+  .app-logo {
+    gap: 0.65rem;
+  }
+
+  .app-logo__name {
+    font-size: 1.1rem;
+  }
+}
