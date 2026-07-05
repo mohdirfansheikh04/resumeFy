@@ -532,6 +532,10 @@ $font-stack:     system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Robot
         align-items: flex-start;
     }
 
+    .panel__textarea {
+        min-height: 140px;
+    }
+
     .section-label {
         flex-wrap: wrap;
     }
